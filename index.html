@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="/js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <button id="theme-toggle" aria-label="Toggle dark mode">Dark Mode</button>
+    </header>
+    <div class="container">
+        <div class="title">STOPWATCH</div>
+        <div id="timer">00:00:00:00</div>
+        <div id="button">
+            <button id="start" onclick="start()">Start</button>
+            <button id="stop" onclick="stop()">Stop</button>
+            <button id="reset" onclick="reset()">Reset</button>
+            <button id="lap" onclick="lap()">Lap</button>
+        </div>
+       <div id="details">
+    <ul id="laps">
+        <!-- Laps will be added here -->
+    </ul>
+</div>
+    </div>
+</body>
+</html>
