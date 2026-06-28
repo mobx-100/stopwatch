@@ -1,5 +1,7 @@
 # ⏱️ Stopwatch
 
+![Stopwatch Demo](sample.gif)
+
 A simple and responsive stopwatch application built using **HTML**, **CSS**, and **JavaScript**. It provides accurate time tracking with millisecond precision, supports lap recording, and includes a light/dark theme toggle for an improved user experience.
 
 ## 🚀 Features
